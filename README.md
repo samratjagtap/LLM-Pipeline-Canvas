@@ -1,4 +1,4 @@
-# LLM Pipeline Builder
+# LLM Pipeline Canvas
 
 A visual, node-based pipeline editor for building data and LLM workflows. Drag and drop nodes onto a canvas, connect them, and design pipelines. The **frontend** is a React Flow app; the **backend** validates pipelines and checks that the graph is a DAG (Directed Acyclic Graph).
 
