@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: 'TASA Explorer', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 
+    'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0f; 
+  transition: background-color 0.3s ease;
+  font-feature-settings: "kern" 1;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+.react-flow__background {
+  opacity: 1 !important;
+}
+
+.react-flow__background-dots {
+  opacity: 1 !important;
+}
+
+.react-flow__background-dot {
+  opacity: 1 !important;
+}
+
+
+.custom-minimap {
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.custom-minimap .react-flow__minimap-mask {
+  fill: rgba(132, 0, 255, 0.1) !important;
+}
+
+.custom-minimap .react-flow__minimap-node {
+  fill: rgba(132, 0, 255, 0.3) !important;
+  stroke: rgba(132, 0, 255, 0.5) !important;
+}
+
+
+.node-select {
+  transition: all 0.2s ease !important;
+}
+
+.node-select option {
+  padding: 8px !important;
+}
+
+
+div[contenteditable][data-placeholder]:empty:before {
+  content: attr(data-placeholder);
+  color: rgba(128, 128, 128, 0.5);
+  pointer-events: none;
+  position: absolute;
+}
+
+div[contenteditable][data-placeholder]:focus:empty:before {
+  display: none;
+}
+
+
+.react-flow__controls {
+  position: absolute !important;
+  bottom: 140px !important;
+  right: 230px !important; 
+  top: auto !important;
+  left: auto !important;
+  margin-bottom: 0 !important;
+}
+
+
+.custom-minimap {
+  position: absolute !important;
+  bottom: 120px !important;
+  right: 20px !important;
+  top: auto !important;
+  left: auto !important;
+}
+
+
+.result-modal-backdrop {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 10000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+.result-modal-content {
+  position: relative !important;
+  margin: auto !important;
+}

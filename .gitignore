@@ -1,0 +1,36 @@
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Build / output
+frontend/build/
+frontend/coverage/
+
+# Python
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.env
+.venv/
+env/
+
+# IDE / OS
+.DS_Store
+DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archives (optional)
+*.zip
